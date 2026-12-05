@@ -1,0 +1,29 @@
+Start testing: Dec 04 23:20 Central Standard Time
+----------------------------------------------------------
+1/1 Testing: cuda_numerical_correctness
+1/1 Test: cuda_numerical_correctness
+Command: "C:/Users/krant/Documents/Codex/cuda-heat-build-1204/Release/heat_cuda.exe" "--self-test"
+Directory: C:/Users/krant/Documents/Codex/cuda-heat-build-1204
+"cuda_numerical_correctness" start time: Dec 04 23:20 Central Standard Time
+Output:
+----------------------------------------------------------
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+CUDA device: 0
+CUDA block: 32 x 8
+Self-test: PASS (48 full-grid comparisons including asymmetric fields, analytic 3x3 and 5x5 checks)
+Max absolute error: 0.00000000000000000e+00
+Absolute tolerance: 9.99999999999999980e-13
+<end of output>
+Test time =   0.22 sec
+----------------------------------------------------------
+Test Passed.
+"cuda_numerical_correctness" end time: Dec 04 23:20 Central Standard Time
+"cuda_numerical_correctness" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 04 23:20 Central Standard Time
+
+correctness =   0.22 sec*proc
+
+cuda =   0.22 sec*proc
+

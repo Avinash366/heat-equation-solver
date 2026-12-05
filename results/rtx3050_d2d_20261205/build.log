@@ -1,0 +1,49 @@
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26300.
+-- The CXX compiler identification is MSVC 19.51.36260.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenMP_CXX: -openmp (found version "2.0")
+-- Found OpenMP: TRUE (found version "2.0")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- Looking for a CUDA compiler
+-- Looking for a CUDA compiler - C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/bin/nvcc.exe
+-- The CUDA compiler identification is NVIDIA 13.5.37 with host compiler MSVC 19.51.36260.0
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/bin/nvcc.exe - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Configuring done (15.9s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/krant/Documents/Codex/heat-d2d-build-1205
+MSBuild version 18.10.1-1.26427.6+3cd27c13e for .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule C:/Users/krant/Documents/Codex/2026-12-04/referenced-chatgpt-conversation-this-is-an/work/heat-d2d/CMakeLists.txt
+  Building Custom Rule C:/Users/krant/Documents/Codex/2026-12-04/referenced-chatgpt-conversation-this-is-an/work/heat-d2d/CMakeLists.txt
+  Building Custom Rule C:/Users/krant/Documents/Codex/2026-12-04/referenced-chatgpt-conversation-this-is-an/work/heat-d2d/CMakeLists.txt
+  Building Custom Rule C:/Users/krant/Documents/Codex/2026-12-04/referenced-chatgpt-conversation-this-is-an/work/heat-d2d/CMakeLists.txt
+  Building Custom Rule C:/Users/krant/Documents/Codex/2026-12-04/referenced-chatgpt-conversation-this-is-an/work/heat-d2d/CMakeLists.txt
+  Compiling CUDA source file ..\2026-12-04\referenced-chatgpt-conversation-this-is-an\work\heat-d2d\src\heat_cuda.cu...
+  heat_threads.cpp
+  heat_sequential.cpp
+  heat_optimized.cpp
+  
+  C:\Users\krant\Documents\Codex\heat-d2d-build-1205>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.5\bin\nvcc.exe"  --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\bin\HostX64\x64" -x cu    -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.5\include"     --keep-dir heat_cuda\x64\Release  -maxrregcount=0     --machine 64 --compile -forward-unknown-to-host-compiler -std=c++17 --generate-code=arch=compute_86,code=[compute_86,sm_86] -Xcompiler="/EHsc -Ob2"   -D_WINDOWS -DNDEBUG -D"CMAKE_INTDIR=\"Release\"" -D_MBCS -D"CMAKE_INTDIR=\"Release\"" -Xcompiler "/EHsc /W1 /nologo /O2 /FS   /MD /GR" -Xcompiler "/Fdheat_cuda.dir\Release\vc145.pdb" -o heat_cuda.dir\Release\heat_cuda.obj "C:\Users\krant\Documents\Codex\2026-12-04\referenced-chatgpt-conversation-this-is-an\work\heat-d2d\src\heat_cuda.cu" 
+  heat_optimized.vcxproj -> C:\Users\krant\Documents\Codex\heat-d2d-build-1205\Release\heat_optimized.exe
+  heat_sequential.vcxproj -> C:\Users\krant\Documents\Codex\heat-d2d-build-1205\Release\heat_sequential.exe
+  heat_threads.vcxproj -> C:\Users\krant\Documents\Codex\heat-d2d-build-1205\Release\heat_threads.exe
+  heat_cuda.cu
+  heat_openmp.cpp
+  heat_cuda.vcxproj -> C:\Users\krant\Documents\Codex\heat-d2d-build-1205\Release\heat_cuda.exe
+  heat_openmp.vcxproj -> C:\Users\krant\Documents\Codex\heat-d2d-build-1205\Release\heat_openmp.exe
+  Building Custom Rule C:/Users/krant/Documents/Codex/2026-12-04/referenced-chatgpt-conversation-this-is-an/work/heat-d2d/CMakeLists.txt

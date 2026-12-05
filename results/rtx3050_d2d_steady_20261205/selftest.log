@@ -1,0 +1,30 @@
+UpdateCTestConfiguration  from :C:/Users/krant/Documents/Codex/heat-d2d-build-1205/DartConfiguration.tcl
+Parse Config file:C:/Users/krant/Documents/Codex/heat-d2d-build-1205/DartConfiguration.tcl
+Test project C:/Users/krant/Documents/Codex/heat-d2d-build-1205
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: cuda_numerical_correctness
+
+1: Test command: C:\Users\krant\Documents\Codex\heat-d2d-build-1205\Release\heat_cuda.exe "--self-test"
+1: Working Directory: C:/Users/krant/Documents/Codex/heat-d2d-build-1205
+1: Test timeout computed to be: 1500
+1: GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+1: CUDA device: 0
+1: CUDA block: 32 x 8
+1: Self-test: PASS (48 full-grid comparisons including asymmetric fields, analytic 3x3 and 5x5 checks)
+1: Max absolute error: 0.00000000000000000e+00
+1: Absolute tolerance: 9.99999999999999980e-13
+1/1 Test #1: cuda_numerical_correctness .......   Passed    0.26 sec
+
+100% tests passed out of 1
+
+Label Time Summary:
+correctness    =   0.26 sec*proc (1 test)
+cuda           =   0.26 sec*proc (1 test)
+
+Total Test time (real) =   0.31 sec

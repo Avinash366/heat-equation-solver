@@ -1,0 +1,147 @@
+{
+  "unchanged_original_files": 34,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "47e25022a6576253a1e41bc96601716f12090879352af03abcf9fdfdd315f7bd"
+    },
+    {
+      "path": "benchmark_comparison.png",
+      "sha256": "562457f67febd527658548268398b81f32142e2317a5b286a8362e8679cd6002"
+    },
+    {
+      "path": "benchmark_plot.py",
+      "sha256": "bb9d8200e030760d32f0a3996c66bfb28c26b2947b0e7b48d080bb302b47f84c"
+    },
+    {
+      "path": "benchmarks_1threads.csv",
+      "sha256": "f82c209270f4898e22d49d9bca7d4731ff755f45a12b456b70e46c01488a8f15"
+    },
+    {
+      "path": "benchmarks_2threads.csv",
+      "sha256": "6b367e173a09ca2803e5bd07715ee5944c1172dec2167faa11fed107d20bb4c8"
+    },
+    {
+      "path": "benchmarks_4threads.csv",
+      "sha256": "4bda41cae0bfc097e68a46650727a8bdfb96be77b3f63ad72fc7a8de7afabee9"
+    },
+    {
+      "path": "benchmarks_8threads.csv",
+      "sha256": "4109abc7ef212239d71c0faac44e386e93327750e31c6c8432576a3e0a6bb6ab"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "sha256": "d5aa5d1279b96eeffdddef1bd8b8fc146f5f1352fd650145c1a8864350b50e53"
+    },
+    {
+      "path": "heatmap.png",
+      "sha256": "3831d1a22d675d34abd0b35ccdeb3ef2a00c77ed514cb064201fdf34cac93a48"
+    },
+    {
+      "path": "plot_cuda_benchmarks.py",
+      "sha256": "a7cc2e3d5332fb6d92a3ac9dd741c64f29346028792baacf27257d448bf5d34d"
+    },
+    {
+      "path": "release_benchmark_comparison.png",
+      "sha256": "39deaeeae4e561d3bb2edafdc1258240a9797f10b90dea1948b0633c75c199b6"
+    },
+    {
+      "path": "release_benchmark_plot.py",
+      "sha256": "c4a1a1ebf0d05140da34478469b819578ba6a0a81f7c21f56909e8b99076f574"
+    },
+    {
+      "path": "release_benchmarks.csv",
+      "sha256": "8baabc38e65fdbb9f4834d4aa45fa6e62ac14c263df688ba95694d88dcd12d49"
+    },
+    {
+      "path": "run_benchmarks.ps1",
+      "sha256": "5cb4f87c7ba8d269cfb71e1f7f1df69f1b2bcf9ac49a67c0ab0f23786d852928"
+    },
+    {
+      "path": "thread_scaling.csv",
+      "sha256": "932b8768b7bef49c8d12728105bdac86463410a2bdf2070004a662c6c07a6524"
+    },
+    {
+      "path": "thread_scaling.png",
+      "sha256": "de3efd19b134cff3e8a791aa911c11ac0d40768c4359617da2a5cef4616ffd89"
+    },
+    {
+      "path": "thread_sweep_plot.py",
+      "sha256": "4747c1f3f2d91241107b8d8947f00138d07571b2061e3a6a934d902becb41d36"
+    },
+    {
+      "path": "visualize.py",
+      "sha256": "2c855ab0a6fa04401670ecdd106a57f98426c3f02cf14ace5c1b909a273a618e"
+    },
+    {
+      "path": "deliverables/heat_diffusion_project_presentation.pptx",
+      "sha256": "41cfa02182b36ed3cc87b6b4a6c05e04c20c2a0cc27c858c3ba8e646fe344dd9"
+    },
+    {
+      "path": "results/rtx3050/correctness.log",
+      "sha256": "b8285ffb9bbcb4a2d031f940e6733898fe3c714ca333c244edb429b7b742e1c8"
+    },
+    {
+      "path": "results/rtx3050/cuda_benchmark_comparison.png",
+      "sha256": "8b655bf73483278e9c1621e9191885e2e0a3e655ec5d67337f83bcb4b7feb26a"
+    },
+    {
+      "path": "results/rtx3050/cuda_benchmark_comparison.svg",
+      "sha256": "af4236b5cc90cf85c1ffbbbf861dd36a5baaeea69eca6be3c02b0ca1f14c02f1"
+    },
+    {
+      "path": "results/rtx3050/cuda_speedup.png",
+      "sha256": "2bc747e62d97ce36c752f97f5d2af8e68ac9b59b6f95517d97cefc177f707d5e"
+    },
+    {
+      "path": "results/rtx3050/cuda_speedup.svg",
+      "sha256": "ca0f10dc39027ca15e0ff938fd4dd2625a19182a84578e31d65dedda13af68fa"
+    },
+    {
+      "path": "results/rtx3050/metadata.json",
+      "sha256": "7a88386832086d9c63754bf9e39b54b4c1a06427a633e1e001f991a6e8bbebc3"
+    },
+    {
+      "path": "results/rtx3050/preservation.json",
+      "sha256": "9e3c1c4d4ca015a8a9e0b22d908f7c5ecd09cea0c949d24a224a39543ef745fc"
+    },
+    {
+      "path": "results/rtx3050/raw.csv",
+      "sha256": "1fb8c46afa28b9db02701963ecb4b335985a877f6529affe67118b75e36961e6"
+    },
+    {
+      "path": "results/rtx3050/selftest.log",
+      "sha256": "db7cfc965c03ff511fa5b8c67d5a4bdc157b53c4a3b569193da4534d8356050f"
+    },
+    {
+      "path": "results/rtx3050/summary.csv",
+      "sha256": "f9066f70d402a7c22fa1cc55c6f3a2f17a648538f9b7620bd7e5f705a664ac0d"
+    },
+    {
+      "path": "src/common.hpp",
+      "sha256": "0ecf94c25016749397fb90b45db820f549997e6eb3a1fa2b8cdfe643eb31d0f0"
+    },
+    {
+      "path": "src/heat_openmp.cpp",
+      "sha256": "39e21c697b52f1c744cf22abdfaaf10f2a5545121f92109eadcfcd364604c606"
+    },
+    {
+      "path": "src/heat_optimized.cpp",
+      "sha256": "adc783ee933e37a72b3343c7915b55b0aa718e1841b7eeccac0a91f2c07b846c"
+    },
+    {
+      "path": "src/heat_sequential.cpp",
+      "sha256": "e1a1e8b39682116ea864fd27d5bc0a4e37d0818b4ec1efa79c36f3eb82d749ab"
+    },
+    {
+      "path": "src/heat_threads.cpp",
+      "sha256": "2e784020317dff7b0ffa8d7c619b77dbae9425aa0c47f5c86ce43831b8d073f6"
+    }
+  ],
+  "updated_files": [
+    "README.md",
+    "run_cuda_benchmarks.py",
+    "src/heat_cuda.cu"
+  ],
+  "timing_scope": "Device allocations and frees remain included in solve_ms."
+}

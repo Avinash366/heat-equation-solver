@@ -1,0 +1,157 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-05T05:21:38.590141+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "logical_processors": 20,
+  "gpu": "name, driver_version, memory.total [MiB], compute_cap\nNVIDIA GeForce RTX 3050 Laptop GPU, 616.56, 4096 MiB, 8.6",
+  "cuda_compiler": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2026 NVIDIA Corporation\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\nCuda compilation tools, release 13.5, V13.5.37\nBuild cuda_13.5.r13.5/compiler.39125733_0",
+  "cmake": "cmake version 4.4.3\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+  "build": {
+    "cache_path": "C:\\Users\\krant\\Documents\\Codex\\cuda-heat-build-1204\\CMakeCache.txt",
+    "configuration": "Release",
+    "cmake_cache": {
+      "CMAKE_GENERATOR": "Visual Studio 18 2026",
+      "CMAKE_BUILD_TYPE": "",
+      "CMAKE_CONFIGURATION_TYPES": "Debug;Release;MinSizeRel;RelWithDebInfo",
+      "CMAKE_CXX_COMPILER": "",
+      "CMAKE_CUDA_COMPILER": "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/bin/nvcc.exe",
+      "CMAKE_CUDA_ARCHITECTURES": "86",
+      "CMAKE_CXX_FLAGS": "/DWIN32 /D_WINDOWS /GR /EHsc",
+      "CMAKE_CXX_FLAGS_RELEASE": "/O2 /Ob2 /DNDEBUG",
+      "CMAKE_CUDA_FLAGS": "-D_WINDOWS -Xcompiler=\" /GR /EHsc\"",
+      "CMAKE_CUDA_FLAGS_RELEASE": "-Xcompiler=\"-O2 -Ob2\" -DNDEBUG",
+      "CMAKE_HOME_DIRECTORY": "C:/Users/krant/Documents/Codex/2026-12-04/referenced-chatgpt-conversation-this-is-an/work/heat-equation-solver"
+    },
+    "note": "Release configuration inferred from CMake cache and executable directory; rebuild after changing sources.",
+    "compiler_info": {
+      "cxx": {
+        "info_file": "C:\\Users\\krant\\Documents\\Codex\\cuda-heat-build-1204\\CMakeFiles\\4.4.3\\CMakeCXXCompiler.cmake",
+        "compiler": "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe",
+        "id": "MSVC",
+        "version": "19.51.36260.0",
+        "host_compiler": "",
+        "host_id": "",
+        "host_version": "",
+        "simulate_id": "",
+        "simulate_version": ""
+      },
+      "cuda": {
+        "info_file": "C:\\Users\\krant\\Documents\\Codex\\cuda-heat-build-1204\\CMakeFiles\\4.4.3\\CMakeCUDACompiler.cmake",
+        "compiler": "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.5/bin/nvcc.exe",
+        "id": "NVIDIA",
+        "version": "13.5.37",
+        "host_compiler": "",
+        "host_id": "MSVC",
+        "host_version": "19.51.36260.0",
+        "simulate_id": "MSVC",
+        "simulate_version": "19.51"
+      }
+    }
+  },
+  "power_before": {
+    "ac_line_status": "online",
+    "battery_percent": 94,
+    "active_scheme": "Power Scheme GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)"
+  },
+  "settings": {
+    "sizes": [
+      500,
+      1000,
+      1500
+    ],
+    "steps": 100,
+    "threads": 8,
+    "runs": 7,
+    "warmups_per_solver_and_size": 1,
+    "seed": 6360,
+    "build_dir": "C:\\Users\\krant\\Documents\\Codex\\cuda-heat-build-1204\\Release"
+  },
+  "precision": "double",
+  "ordering": "seeded shuffle for every grid and repetition",
+  "timing_scopes": {
+    "simulation_ms": "CPU timed simulation loop (threads includes worker creation/join); CUDA host launch loop plus device synchronization; initialization, validation, checksum and output excluded",
+    "kernel_ms": "CUDA event elapsed time around the launch loop; may include idle gaps between host launches",
+    "solve_ms": "CUDA device allocation, both input buffer copies, simulation, final device-to-host copy and freeing; excludes host initialization and context warmup"
+  },
+  "rounding": "Legacy CPU programs print times to 0.01 ms, center to 0.01 degrees, checksum to 0.000001",
+  "completed_utc": "2026-12-05T05:21:59.717313+00:00",
+  "elapsed_seconds": 20.95299999997951,
+  "measured_runs": 105,
+  "power_after": {
+    "ac_line_status": "online",
+    "battery_percent": 94,
+    "active_scheme": "Power Scheme GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)"
+  },
+  "provenance": {
+    "collected_utc": "2026-12-05T05:25:54.217662+00:00",
+    "hash_algorithm": "SHA256",
+    "source_root": "C:\\Users\\krant\\Documents\\Codex\\2026-12-04\\referenced-chatgpt-conversation-this-is-an\\work\\heat-equation-solver",
+    "executables": {
+      "heat_sequential": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\cuda-heat-build-1204\\Release\\heat_sequential.exe",
+        "bytes": 22528,
+        "sha256": "27921a5eba436cd7410c547ef26f526ce3fd42ecee92a797b2e800551c0c3b83"
+      },
+      "heat_openmp": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\cuda-heat-build-1204\\Release\\heat_openmp.exe",
+        "bytes": 22016,
+        "sha256": "83c0464cf1145720af8fd53b4c4d320120b3b693a82c87405b36905e575273af"
+      },
+      "heat_threads": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\cuda-heat-build-1204\\Release\\heat_threads.exe",
+        "bytes": 38912,
+        "sha256": "3e741e097312d433f1cd31012502e0e7ac647f29470bbe54a2e608b2edcbf919"
+      },
+      "heat_optimized": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\cuda-heat-build-1204\\Release\\heat_optimized.exe",
+        "bytes": 21504,
+        "sha256": "6d6b676f2075108336f6ce3f0a7958950bac17d4017b7d79e5b602e447ac3559"
+      },
+      "heat_cuda": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\cuda-heat-build-1204\\Release\\heat_cuda.exe",
+        "bytes": 87040,
+        "sha256": "8fd9a2dfc37fb1091997c2e00c4cc01998c542bc8e0a85e8be5dca27bc9f4429"
+      }
+    },
+    "sources": {
+      "CMakeLists.txt": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\2026-12-04\\referenced-chatgpt-conversation-this-is-an\\work\\heat-equation-solver\\CMakeLists.txt",
+        "bytes": 1620,
+        "sha256": "d5aa5d1279b96eeffdddef1bd8b8fc146f5f1352fd650145c1a8864350b50e53"
+      },
+      "src/common.hpp": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\2026-12-04\\referenced-chatgpt-conversation-this-is-an\\work\\heat-equation-solver\\src\\common.hpp",
+        "bytes": 1012,
+        "sha256": "0ecf94c25016749397fb90b45db820f549997e6eb3a1fa2b8cdfe643eb31d0f0"
+      },
+      "src/heat_cuda.cu": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\2026-12-04\\referenced-chatgpt-conversation-this-is-an\\work\\heat-equation-solver\\src\\heat_cuda.cu",
+        "bytes": 18512,
+        "sha256": "d03238c1f3fee6b12d94723c91831aea6e0a28fc174094f2c9f9c0674a7cc1a1"
+      },
+      "src/heat_openmp.cpp": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\2026-12-04\\referenced-chatgpt-conversation-this-is-an\\work\\heat-equation-solver\\src\\heat_openmp.cpp",
+        "bytes": 2154,
+        "sha256": "39e21c697b52f1c744cf22abdfaaf10f2a5545121f92109eadcfcd364604c606"
+      },
+      "src/heat_optimized.cpp": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\2026-12-04\\referenced-chatgpt-conversation-this-is-an\\work\\heat-equation-solver\\src\\heat_optimized.cpp",
+        "bytes": 2507,
+        "sha256": "adc783ee933e37a72b3343c7915b55b0aa718e1841b7eeccac0a91f2c07b846c"
+      },
+      "src/heat_sequential.cpp": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\2026-12-04\\referenced-chatgpt-conversation-this-is-an\\work\\heat-equation-solver\\src\\heat_sequential.cpp",
+        "bytes": 2060,
+        "sha256": "e1a1e8b39682116ea864fd27d5bc0a4e37d0818b4ec1efa79c36f3eb82d749ab"
+      },
+      "src/heat_threads.cpp": {
+        "path": "C:\\Users\\krant\\Documents\\Codex\\2026-12-04\\referenced-chatgpt-conversation-this-is-an\\work\\heat-equation-solver\\src\\heat_threads.cpp",
+        "bytes": 4447,
+        "sha256": "2e784020317dff7b0ffa8d7c619b77dbae9425aa0c47f5c86ce43831b8d073f6"
+      }
+    },
+    "note": "Hashes describe files present at collection time; retain unchanged inputs and binaries to reproduce these measurements. Collected after measurement. Solver sources and measured binaries are unchanged; the CMake minimum was raised from 3.16 to 3.18 after the measured build. Documentation and benchmark provenance reporting were also completed afterward."
+  }
+}

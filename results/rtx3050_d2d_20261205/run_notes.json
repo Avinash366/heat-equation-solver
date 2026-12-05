@@ -1,0 +1,4 @@
+{
+  "reason": "Power scheme changed from Turbo before the run to Silent after the run. Preserve all samples; do not use this run as the current consistent-profile comparison.",
+  "classification": "diagnostic"
+}

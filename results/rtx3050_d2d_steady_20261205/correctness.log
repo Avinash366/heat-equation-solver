@@ -1,0 +1,51 @@
+$ heat_cuda 500 100 --verify
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+CUDA device: 0
+CUDA block: 32 x 8
+Grid: 500 x 500, steps: 100
+Center temperature after 100 steps: 20.506755736629813 degrees
+Grid checksum: 5000079.9999999888
+Simulation time: 2.620500 ms
+GPU kernel time: 2.599936 ms
+GPU solve time: 3.884400 ms
+Verification: PASS
+Max absolute error: 0.00000000000000000e+00
+RMS error: 0.00000000000000000e+00
+Fixed boundaries: PASS
+Temperature range: PASS
+Finite values: PASS
+
+$ heat_cuda 1000 100 --verify
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+CUDA device: 0
+CUDA block: 32 x 8
+Grid: 1000 x 1000, steps: 100
+Center temperature after 100 steps: 20.506755736629813 degrees
+Grid checksum: 20000079.999999877
+Simulation time: 11.085000 ms
+GPU kernel time: 10.827776 ms
+GPU solve time: 14.285900 ms
+Verification: PASS
+Max absolute error: 0.00000000000000000e+00
+RMS error: 0.00000000000000000e+00
+Fixed boundaries: PASS
+Temperature range: PASS
+Finite values: PASS
+
+$ heat_cuda 1500 100 --verify
+GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+CUDA device: 0
+CUDA block: 32 x 8
+Grid: 1500 x 1500, steps: 100
+Center temperature after 100 steps: 20.506755736629813 degrees
+Grid checksum: 45000079.999999747
+Simulation time: 26.107100 ms
+GPU kernel time: 26.090176 ms
+GPU solve time: 32.080400 ms
+Verification: PASS
+Max absolute error: 0.00000000000000000e+00
+RMS error: 0.00000000000000000e+00
+Fixed boundaries: PASS
+Temperature range: PASS
+Finite values: PASS
+

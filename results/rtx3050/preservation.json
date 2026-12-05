@@ -1,0 +1,94 @@
+{
+  "protected_files_unchanged": 21,
+  "files": [
+    {
+      "path": "benchmark_comparison.png",
+      "sha256": "562457f67febd527658548268398b81f32142e2317a5b286a8362e8679cd6002"
+    },
+    {
+      "path": "benchmark_plot.py",
+      "sha256": "bb9d8200e030760d32f0a3996c66bfb28c26b2947b0e7b48d080bb302b47f84c"
+    },
+    {
+      "path": "benchmarks_1threads.csv",
+      "sha256": "f82c209270f4898e22d49d9bca7d4731ff755f45a12b456b70e46c01488a8f15"
+    },
+    {
+      "path": "benchmarks_2threads.csv",
+      "sha256": "6b367e173a09ca2803e5bd07715ee5944c1172dec2167faa11fed107d20bb4c8"
+    },
+    {
+      "path": "benchmarks_4threads.csv",
+      "sha256": "4bda41cae0bfc097e68a46650727a8bdfb96be77b3f63ad72fc7a8de7afabee9"
+    },
+    {
+      "path": "benchmarks_8threads.csv",
+      "sha256": "4109abc7ef212239d71c0faac44e386e93327750e31c6c8432576a3e0a6bb6ab"
+    },
+    {
+      "path": "heatmap.png",
+      "sha256": "3831d1a22d675d34abd0b35ccdeb3ef2a00c77ed514cb064201fdf34cac93a48"
+    },
+    {
+      "path": "release_benchmark_comparison.png",
+      "sha256": "39deaeeae4e561d3bb2edafdc1258240a9797f10b90dea1948b0633c75c199b6"
+    },
+    {
+      "path": "release_benchmark_plot.py",
+      "sha256": "c4a1a1ebf0d05140da34478469b819578ba6a0a81f7c21f56909e8b99076f574"
+    },
+    {
+      "path": "release_benchmarks.csv",
+      "sha256": "8baabc38e65fdbb9f4834d4aa45fa6e62ac14c263df688ba95694d88dcd12d49"
+    },
+    {
+      "path": "run_benchmarks.ps1",
+      "sha256": "5cb4f87c7ba8d269cfb71e1f7f1df69f1b2bcf9ac49a67c0ab0f23786d852928"
+    },
+    {
+      "path": "thread_scaling.csv",
+      "sha256": "932b8768b7bef49c8d12728105bdac86463410a2bdf2070004a662c6c07a6524"
+    },
+    {
+      "path": "thread_scaling.png",
+      "sha256": "de3efd19b134cff3e8a791aa911c11ac0d40768c4359617da2a5cef4616ffd89"
+    },
+    {
+      "path": "thread_sweep_plot.py",
+      "sha256": "4747c1f3f2d91241107b8d8947f00138d07571b2061e3a6a934d902becb41d36"
+    },
+    {
+      "path": "visualize.py",
+      "sha256": "2c855ab0a6fa04401670ecdd106a57f98426c3f02cf14ace5c1b909a273a618e"
+    },
+    {
+      "path": "deliverables/heat_diffusion_project_presentation.pptx",
+      "sha256": "41cfa02182b36ed3cc87b6b4a6c05e04c20c2a0cc27c858c3ba8e646fe344dd9"
+    },
+    {
+      "path": "src/common.hpp",
+      "sha256": "0ecf94c25016749397fb90b45db820f549997e6eb3a1fa2b8cdfe643eb31d0f0"
+    },
+    {
+      "path": "src/heat_openmp.cpp",
+      "sha256": "39e21c697b52f1c744cf22abdfaaf10f2a5545121f92109eadcfcd364604c606"
+    },
+    {
+      "path": "src/heat_optimized.cpp",
+      "sha256": "adc783ee933e37a72b3343c7915b55b0aa718e1841b7eeccac0a91f2c07b846c"
+    },
+    {
+      "path": "src/heat_sequential.cpp",
+      "sha256": "e1a1e8b39682116ea864fd27d5bc0a4e37d0818b4ec1efa79c36f3eb82d749ab"
+    },
+    {
+      "path": "src/heat_threads.cpp",
+      "sha256": "2e784020317dff7b0ffa8d7c619b77dbae9425aa0c47f5c86ce43831b8d073f6"
+    }
+  ],
+  "original_files_updated_with_backup": [
+    ".gitignore",
+    "CMakeLists.txt",
+    "README.md"
+  ]
+}

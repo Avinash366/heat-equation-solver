@@ -1,5 +1,10 @@
 /build/
+/build-cuda/
+/build-cpu/
 /heat_output.csv
 /__pycache__/
 *.py[cod]
 /work/
+
+/.vscode/
+/heat-equation-solver-main/

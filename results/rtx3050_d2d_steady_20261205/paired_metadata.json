@@ -1,0 +1,50 @@
+{
+  "started_utc": "2026-12-05T06:29:06.880853+00:00",
+  "method": "One discarded warmup per binary/grid; seven adjacent pairs per grid; alternating which version runs first. All timers retain allocation, copies and cleanup.",
+  "steps": 100,
+  "runs_per_binary_per_grid": 7,
+  "executables": {
+    "old_h2d": {
+      "path": "C:\\Users\\krant\\Documents\\Codex\\cuda-heat-build-1204\\Release\\heat_cuda.exe",
+      "sha256": "8fd9a2dfc37fb1091997c2e00c4cc01998c542bc8e0a85e8be5dca27bc9f4429"
+    },
+    "new_d2d": {
+      "path": "C:\\Users\\krant\\Documents\\Codex\\heat-d2d-build-1205\\Release\\heat_cuda.exe",
+      "sha256": "91445e987cfc8b97b854a9420d3a838f6d45443b3898488001bfdbbe179f65e6"
+    }
+  },
+  "power_before": {
+    "ac_line_status": "online",
+    "battery_percent": 100,
+    "active_scheme": "Power Scheme GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)"
+  },
+  "power_by_grid": [
+    {
+      "grid_size": 500,
+      "ac_line_status": "online",
+      "battery_percent": 100,
+      "active_scheme": "Power Scheme GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)"
+    },
+    {
+      "grid_size": 1000,
+      "ac_line_status": "online",
+      "battery_percent": 100,
+      "active_scheme": "Power Scheme GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)"
+    },
+    {
+      "grid_size": 1500,
+      "ac_line_status": "online",
+      "battery_percent": 100,
+      "active_scheme": "Power Scheme GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)"
+    }
+  ],
+  "power_after": {
+    "ac_line_status": "online",
+    "battery_percent": 100,
+    "active_scheme": "Power Scheme GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)"
+  },
+  "stable_power_scheme": true,
+  "status": "completed",
+  "completed_utc": "2026-12-05T06:29:13.091748+00:00",
+  "measured_runs": 42
+}
